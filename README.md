@@ -1,7 +1,5 @@
 # AV2-MongoDB-TechStore_final
 
-# AV2 Prática — TechStore
-
 **Aluno:** Henrique Gregorio  
 **Turma:** 2º ano Técnico em TI  
 **Disciplina:** Banco de Dados  
